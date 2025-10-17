@@ -1,0 +1,692 @@
+ResponseId,AI_Use,AISent,AIAcc,AIAgents,JobSat,ConvertedCompYearly,YearsCode,Country
+8900,None,Unfavorable,Highly distrust,"No, and I don't plan to",9.0,90491.0,20.0,Finland
+6934,Heavy,Favorable,Highly distrust,"No, and I don't plan to",,35230.0,3.0,Ukraine
+20003,Heavy,Favorable,Somewhat distrust,"No, but I plan to",4.0,69609.0,10.0,Germany
+36789,None,Very unfavorable,Highly distrust,"No, and I don't plan to",,42165.0,15.0,New Zealand
+29705,Heavy,Favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",5.0,92812.0,17.0,Germany
+19919,None,Favorable,Somewhat trust,"No, and I don't plan to",8.0,48726.0,12.0,France
+14614,None,Unfavorable,Highly distrust,"No, I use AI exclusively in copilot/autocomplete mode",2.0,21000.0,7.0,Belarus
+29380,Heavy,Favorable,Somewhat trust,"No, but I plan to",,1693.0,3.0,Ethiopia
+9126,None,Unfavorable,Neither trust nor distrust,"No, and I don't plan to",6.0,31090.0,5.0,Japan
+25861,None,Favorable,Neither trust nor distrust,"No, and I don't plan to",6.0,27844.0,5.0,Italy
+4941,None,Unfavorable,Somewhat distrust,"No, and I don't plan to",7.0,61245.0,19.0,Russian Federation
+36687,None,Very unfavorable,Highly distrust,"No, and I don't plan to",7.0,100285.0,14.0,United States of America
+10395,Heavy,Indifferent,Highly distrust,"Yes, I use AI agents at work daily",8.0,62547.0,15.0,Netherlands
+18380,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",,92812.0,30.0,Germany
+17140,None,Unfavorable,Somewhat trust,"No, but I plan to",,16338.0,16.0,United Arab Emirates
+75,Heavy,Very favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",5.0,20677.0,8.0,Romania
+1520,None,Indifferent,Highly distrust,"No, and I don't plan to",7.0,99000.0,36.0,Russian Federation
+1586,None,Favorable,Somewhat distrust,"No, and I don't plan to",6.0,120000.0,13.0,United States of America
+9326,Heavy,Favorable,Highly distrust,"No, and I don't plan to",10.0,100000.0,10.0,United States of America
+2836,None,Unfavorable,Somewhat distrust,"No, but I plan to",6.0,100000.0,10.0,United States of America
+20413,None,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",,46057.0,12.0,Czech Republic
+39468,None,Indifferent,Neither trust nor distrust,"No, and I don't plan to",9.0,150000.0,45.0,United States of America
+29065,Heavy,Very favorable,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",5.0,205000.0,25.0,United States of America
+31932,Heavy,Favorable,Highly trust,"Yes, I use AI agents at work weekly",7.0,4300.0,13.0,Ukraine
+1653,Heavy,Very favorable,Highly trust,"No, and I don't plan to",8.0,52207.0,30.0,Spain
+15641,Heavy,Favorable,Somewhat distrust,"Yes, I use AI agents at work weekly",8.0,81210.0,25.0,Germany
+4739,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work weekly",7.0,58120.0,10.0,India
+30321,None,Unsure,Highly distrust,"No, and I don't plan to",,20883.0,36.0,Croatia
+615,None,Indifferent,Highly distrust,"No, and I don't plan to",8.0,106733.0,30.0,Germany
+10251,Heavy,Favorable,Highly distrust,"No, but I plan to",6.0,148241.0,12.0,Norway
+28236,None,Favorable,Neither trust nor distrust,"No, and I don't plan to",9.0,20631.0,10.0,Poland
+7475,None,Favorable,Neither trust nor distrust,"No, but I plan to",9.0,36011.0,6.0,Republic of Korea
+13395,None,Favorable,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,31324.0,14.0,Spain
+3271,Heavy,Very favorable,Somewhat trust,"No, but I plan to",7.0,24513.0,26.0,Indonesia
+11683,Heavy,Unsure,Somewhat trust,"No, but I plan to",8.0,225000.0,17.0,United States of America
+40259,None,Favorable,Somewhat trust,"No, and I don't plan to",8.0,81210.0,18.0,Germany
+35790,None,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",4.0,62180.0,25.0,Japan
+28933,Heavy,Very favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",6.0,140000.0,16.0,United States of America
+44330,None,Indifferent,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",4.0,75000.0,10.0,United States of America
+38105,None,Unfavorable,Somewhat distrust,"No, and I don't plan to",7.0,55687.0,15.0,France
+43475,None,Unfavorable,Somewhat distrust,"No, and I don't plan to",7.0,98000.0,13.0,United States of America
+9773,None,Indifferent,Somewhat distrust,"No, but I plan to",8.0,203026.0,25.0,France
+37730,Heavy,Very favorable,Somewhat distrust,"No, but I plan to",8.0,163833.0,25.0,Brazil
+13187,Heavy,Very favorable,Somewhat trust,"No, but I plan to",8.0,72958.0,32.0,Canada
+42065,Heavy,Very favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",7.0,69609.0,15.0,Germany
+12108,None,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,54457.0,10.0,United Kingdom of Great Britain and Northern Ireland
+15055,Heavy,Unfavorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",9.0,127616.0,20.0,Germany
+12986,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,50000.0,30.0,Russian Federation
+10277,Heavy,Indifferent,Somewhat distrust,"No, but I plan to",9.0,76570.0,12.0,Serbia
+18251,None,Very favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",5.0,200000.0,22.0,United States of America
+5321,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",10.0,135000.0,30.0,United States of America
+10909,Heavy,Indifferent,Highly distrust,"No, but I plan to",6.0,100000.0,25.0,United States of America
+9503,None,Favorable,Somewhat trust,"No, and I don't plan to",7.0,45110.0,9.0,Hungary
+38037,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,117661.0,14.0,Indonesia
+42674,Heavy,Indifferent,Neither trust nor distrust,"No, and I don't plan to",2.0,7030.0,5.0,Singapore
+3055,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",10.0,87550.0,32.0,Canada
+35077,Heavy,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",,1395.0,4.0,India
+25658,None,Very unfavorable,Somewhat distrust,"No, and I don't plan to",7.0,52207.0,26.0,France
+39818,Heavy,Indifferent,Neither trust nor distrust,"Yes, I use AI agents at work weekly",8.0,163370.0,19.0,United Kingdom of Great Britain and Northern Ireland
+4697,None,Very unfavorable,Highly distrust,"No, and I don't plan to",,54000.0,13.0,United States of America
+1478,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",8.0,15082.0,4.0,Germany
+26304,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work weekly",9.0,62893.0,6.0,Sweden
+38996,None,Very unfavorable,Highly distrust,"No, and I don't plan to",3.0,145000.0,12.0,United States of America
+20649,None,Unfavorable,Somewhat distrust,"No, but I plan to",3.0,60000.0,10.0,Ukraine
+33383,None,,,,,1198.0,8.0,Ukraine
+2234,Heavy,Favorable,Somewhat distrust,"No, but I plan to",7.0,208826.0,20.0,Germany
+14910,None,Favorable,Somewhat trust,"No, and I don't plan to",7.0,148791.0,8.0,Switzerland
+40309,Heavy,Favorable,Somewhat distrust,"No, and I don't plan to",,409000.0,45.0,United States of America
+9298,Heavy,Very unfavorable,Highly distrust,"No, and I don't plan to",9.0,185989.0,50.0,Switzerland
+584,Heavy,Indifferent,Somewhat distrust,"Yes, I use AI agents at work monthly or infrequently",8.0,376000.0,30.0,United States of America
+40268,Heavy,Indifferent,Somewhat trust,"Yes, I use AI agents at work daily",8.0,80000.0,21.0,United States of America
+22832,None,Unfavorable,Somewhat distrust,"Yes, I use AI agents at work monthly or infrequently",6.0,54580.0,25.0,Poland
+35496,None,Unfavorable,Somewhat distrust,"Yes, I use AI agents at work monthly or infrequently",,69609.0,30.0,Spain
+16090,Heavy,Favorable,Somewhat trust,"No, but I plan to",,46406.0,16.0,Italy
+22652,Heavy,Favorable,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",9.0,54527.0,7.0,Germany
+3758,Heavy,Very favorable,Somewhat trust,"No, but I plan to",8.0,43009.0,13.0,India
+46933,None,Unsure,Highly distrust,"No, and I don't plan to",,1470.0,1.0,Republic of Korea
+48637,Heavy,Very favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",10.0,120000.0,40.0,Chile
+42453,Heavy,Very favorable,Somewhat distrust,"Yes, I use AI agents at work daily",,162523.0,5.0,Australia
+11704,None,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,217462.0,25.0,United States of America
+10557,Heavy,Favorable,Highly distrust,"No, but I plan to",8.0,81210.0,15.0,Germany
+28476,Heavy,Favorable,Neither trust nor distrust,"No, and I don't plan to",7.0,26000.0,5.0,Ukraine
+43634,Heavy,Favorable,Neither trust nor distrust,"No, and I don't plan to",6.0,156620.0,15.0,Spain
+28225,None,Indifferent,Somewhat distrust,"No, and I don't plan to",7.0,229819.0,30.0,Canada
+20692,Heavy,Very favorable,Highly distrust,"Yes, I use AI agents at work daily",,110000.0,25.0,Poland
+31596,None,Favorable,Neither trust nor distrust,"No, but I plan to",6.0,34872.0,7.0,India
+33083,None,Favorable,Neither trust nor distrust,"No, but I plan to",8.0,160000.0,11.0,United States of America
+4819,Heavy,Very favorable,Somewhat trust,"No, and I don't plan to",8.0,75410.0,14.0,Greece
+35599,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",9.0,104413.0,13.0,Germany
+16487,None,Favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,97452.0,28.0,Austria
+13811,Heavy,Very unfavorable,Highly distrust,"No, and I don't plan to",7.0,81870.0,20.0,Poland
+14813,Heavy,Favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",7.0,109438.0,39.0,Canada
+44592,None,Very unfavorable,Highly distrust,"No, and I don't plan to",6.0,86450.0,20.0,United Kingdom of Great Britain and Northern Ireland
+20820,None,Very unfavorable,Somewhat distrust,"No, and I don't plan to",10.0,245700.0,10.0,United States of America
+2068,Heavy,Favorable,Somewhat trust,"No, but I plan to",8.0,176131.0,16.0,United States of America
+13328,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",5.0,37125.0,10.0,Czech Republic
+2542,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work weekly",9.0,31322.0,10.0,New Zealand
+226,Heavy,Unfavorable,Somewhat distrust,"No, but I plan to",1.0,69609.0,30.0,Germany
+37492,Heavy,Favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,18000.0,15.0,Bangladesh
+22263,Heavy,Favorable,Somewhat distrust,"Yes, I use AI agents at work weekly",6.0,141000.0,12.0,United States of America
+24335,None,Favorable,Somewhat trust,"No, and I don't plan to",7.0,335000.0,30.0,United States of America
+642,None,Very favorable,Somewhat trust,"No, and I don't plan to",10.0,220000.0,9.0,United States of America
+1832,None,Unsure,Neither trust nor distrust,"No, and I don't plan to",,23203.0,43.0,France
+5981,None,Indifferent,Somewhat distrust,"No, and I don't plan to",6.0,41765.0,6.0,Netherlands
+6402,Heavy,Very favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",0.0,163370.0,45.0,United Kingdom of Great Britain and Northern Ireland
+35986,Heavy,Very favorable,Highly trust,"Yes, I use AI agents at work weekly",0.0,41846.0,25.0,India
+5002,None,Very unfavorable,Highly distrust,"No, and I don't plan to",9.0,100000.0,15.0,United States of America
+38270,None,,,,6.0,44112.0,14.0,Romania
+15794,None,Very unfavorable,Highly distrust,"No, and I don't plan to",7.0,31324.0,7.0,Italy
+14955,Heavy,Favorable,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",9.0,200000.0,30.0,United States of America
+7087,Heavy,Unfavorable,Somewhat distrust,"No, and I don't plan to",,104413.0,36.0,Netherlands
+41036,None,Indifferent,Somewhat distrust,"No, and I don't plan to",8.0,72958.0,30.0,Canada
+35970,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",7.0,31904.0,6.0,Spain
+40973,None,Indifferent,Somewhat distrust,"No, but I plan to",10.0,144500.0,10.0,United States of America
+6278,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work weekly",,130000.0,7.0,United States of America
+27035,None,Favorable,Somewhat distrust,"Yes, I use AI agents at work weekly",7.0,69609.0,15.0,Spain
+36362,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",10.0,40000.0,5.0,Nigeria
+2045,None,Very unfavorable,Somewhat distrust,"No, and I don't plan to",7.0,29951.0,8.0,United Kingdom of Great Britain and Northern Ireland
+16659,Heavy,Favorable,Somewhat trust,,5.0,6553.0,5.0,Brazil
+11655,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work weekly",10.0,1114.0,1.0,China
+5159,None,Favorable,Somewhat trust,"No, and I don't plan to",,80000.0,25.0,United States of America
+21375,Heavy,Indifferent,Somewhat distrust,"Yes, I use AI agents at work daily",9.0,44658.0,21.0,Russian Federation
+36536,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work monthly or infrequently",8.0,14417.0,5.0,Brazil
+34147,Heavy,Favorable,Highly trust,"Yes, I use AI agents at work daily",,250000.0,5.0,Germany
+27368,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work monthly or infrequently",9.0,204212.0,28.0,United Kingdom of Great Britain and Northern Ireland
+38378,Heavy,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",9.0,138000.0,7.0,United States of America
+19097,Heavy,Unfavorable,Highly distrust,,8.0,162523.0,40.0,Australia
+45055,Heavy,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",6.0,38206.0,16.0,Poland
+10792,Heavy,Favorable,Somewhat trust,"No, and I don't plan to",5.0,250000.0,39.0,United States of America
+15464,None,Unfavorable,Highly distrust,"No, and I don't plan to",7.0,102093.0,25.0,Netherlands
+28575,Heavy,Very favorable,Neither trust nor distrust,"No, but I plan to",3.0,140000.0,35.0,United States of America
+37512,Heavy,Indifferent,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",7.0,116023.0,26.0,Romania
+11143,Heavy,Unfavorable,Somewhat distrust,"No, and I don't plan to",6.0,53367.0,11.0,Germany
+183,Heavy,Favorable,Somewhat distrust,"No, but I plan to",6.0,94846.0,40.0,Canada
+11589,Heavy,Very unfavorable,Highly distrust,"No, and I don't plan to",5.0,155000.0,10.0,United States of America
+43443,Heavy,Indifferent,Somewhat distrust,"Yes, I use AI agents at work daily",,12694.0,10.0,Jordan
+10030,Heavy,Indifferent,Somewhat distrust,"No, and I don't plan to",5.0,100765.0,25.0,Australia
+28663,Heavy,Very favorable,Somewhat distrust,"Yes, I use AI agents at work daily",7.0,140906.0,31.0,United Kingdom of Great Britain and Northern Ireland
+38196,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,4000.0,2.0,Nepal
+269,Heavy,Very favorable,Neither trust nor distrust,"No, but I plan to",4.0,63808.0,12.0,Spain
+21261,Heavy,Favorable,Somewhat trust,,7.0,180000.0,41.0,United States of America
+42827,None,Favorable,Somewhat distrust,"Yes, I use AI agents at work monthly or infrequently",4.0,43009.0,8.0,India
+36649,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work monthly or infrequently",8.0,12273.0,35.0,Bangladesh
+11469,None,Indifferent,Neither trust nor distrust,"Yes, I use AI agents at work monthly or infrequently",,20923.0,18.0,India
+13907,Heavy,Favorable,Somewhat trust,"No, but I plan to",8.0,197000.0,39.0,United States of America
+13079,None,Very unfavorable,Highly distrust,"No, and I don't plan to",7.0,12530.0,11.0,Germany
+3033,None,Favorable,Neither trust nor distrust,"No, but I plan to",6.0,81262.0,22.0,Australia
+22744,None,Indifferent,Somewhat distrust,"No, and I don't plan to",8.0,72000.0,15.0,United States of America
+16893,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",9.0,131325.0,18.0,Canada
+34705,None,Very unfavorable,Highly distrust,"No, and I don't plan to",4.0,41533.0,7.0,France
+40013,Heavy,Very favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",10.0,38228.0,19.0,Brazil
+9723,Heavy,Very favorable,Neither trust nor distrust,"No, but I plan to",7.0,69609.0,10.0,France
+6605,None,Very unfavorable,Highly distrust,"No, and I don't plan to",10.0,85306.0,30.0,Argentina
+32742,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work monthly or infrequently",4.0,66000.0,15.0,United States of America
+44223,Heavy,Indifferent,Neither trust nor distrust,,5.0,5000.0,5.0,Zimbabwe
+29410,Heavy,Very favorable,Somewhat distrust,"Yes, I use AI agents at work weekly",,102093.0,25.0,Italy
+4261,Heavy,Favorable,Somewhat trust,"No, but I plan to",6.0,27844.0,9.0,Montenegro
+10483,None,,,,7.0,92812.0,20.0,France
+48373,None,,,,7.0,100000.0,10.0,Colombia
+18478,None,Unfavorable,Somewhat distrust,"No, and I don't plan to",9.0,142000.0,26.0,United States of America
+29127,None,Favorable,Somewhat trust,"No, but I plan to",7.0,120000.0,20.0,United States of America
+40734,None,Unfavorable,Somewhat distrust,"No, but I plan to",,265000.0,20.0,United States of America
+42668,Heavy,Favorable,Somewhat distrust,"No, but I plan to",8.0,457710.0,24.0,Netherlands
+39012,Heavy,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",9.0,255000.0,26.0,United States of America
+8950,None,Very unfavorable,Highly distrust,"No, and I don't plan to",6.0,170000.0,15.0,United States of America
+22568,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work weekly",7.0,15041.0,7.0,Paraguay
+42449,Heavy,Indifferent,Neither trust nor distrust,"No, and I don't plan to",,87011.0,18.0,France
+29819,None,Very unfavorable,Highly distrust,"No, and I don't plan to",8.0,116015.0,25.0,Italy
+3325,Heavy,Favorable,Neither trust nor distrust,"No, but I plan to",6.0,69643.0,23.0,China
+11658,Heavy,Favorable,Somewhat trust,"No, but I plan to",7.0,52915.0,8.0,Azerbaijan
+34396,Heavy,Very favorable,Neither trust nor distrust,,,190598.0,25.0,United Kingdom of Great Britain and Northern Ireland
+10786,Heavy,Very favorable,Somewhat trust,,,1150.0,3.0,Ukraine
+35947,None,Unfavorable,Somewhat distrust,"No, and I don't plan to",9.0,84408.0,48.0,United Kingdom of Great Britain and Northern Ireland
+32665,None,,,,8.0,93387.0,25.0,Canada
+43479,None,Very unfavorable,Highly distrust,"No, and I don't plan to",3.0,81210.0,10.0,France
+21176,None,Favorable,Somewhat trust,"No, but I plan to",5.0,25000.0,28.0,United States of America
+44384,None,,,,8.0,98612.0,12.0,Germany
+20715,Heavy,Indifferent,Neither trust nor distrust,"Yes, I use AI agents at work daily",9.0,83858.0,20.0,Hungary
+31569,Heavy,Unfavorable,Highly distrust,"No, but I plan to",9.0,170000.0,17.0,United States of America
+357,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",,127616.0,11.0,Hungary
+11063,Heavy,Favorable,Somewhat trust,"No, but I plan to",,69744.0,25.0,India
+39938,Heavy,Very favorable,Somewhat distrust,"Yes, I use AI agents at work daily",8.0,214627.0,21.0,Germany
+31171,Heavy,Indifferent,Somewhat distrust,"Yes, I use AI agents at work weekly",8.0,24000.0,6.0,Pakistan
+33664,None,Unfavorable,Somewhat distrust,"Yes, I use AI agents at work weekly",8.0,155000.0,27.0,United States of America
+5019,Heavy,Favorable,Neither trust nor distrust,"No, and I don't plan to",9.0,60000.0,6.0,United States of America
+2011,None,Favorable,Somewhat trust,"No, and I don't plan to",9.0,66038.0,13.0,Sweden
+35210,None,Unfavorable,Highly distrust,"No, I use AI exclusively in copilot/autocomplete mode",4.0,60328.0,30.0,Portugal
+3769,Heavy,Favorable,Somewhat trust,"No, and I don't plan to",6.0,8779.0,4.0,Philippines
+29723,None,Indifferent,Somewhat distrust,"No, and I don't plan to",,30164.0,12.0,Germany
+6267,None,Indifferent,Neither trust nor distrust,"No, and I don't plan to",3.0,64968.0,10.0,Croatia
+15724,Heavy,Very favorable,Somewhat trust,"No, but I plan to",7.0,117459.0,30.0,New Zealand
+14106,None,Very unfavorable,Highly distrust,"No, and I don't plan to",3.0,122527.0,31.0,United Kingdom of Great Britain and Northern Ireland
+19105,None,Indifferent,Somewhat distrust,"No, and I don't plan to",8.0,81210.0,12.0,Germany
+6690,None,Indifferent,Somewhat distrust,"No, but I plan to",7.0,68071.0,6.0,United Kingdom of Great Britain and Northern Ireland
+3100,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",,30000.0,4.0,United States of America
+38684,None,Indifferent,Highly distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,116733.0,24.0,Canada
+35316,None,Favorable,Neither trust nor distrust,"No, and I don't plan to",,91198.0,48.0,Canada
+14724,None,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work weekly",6.0,103253.0,24.0,Netherlands
+16377,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,42572.0,26.0,Poland
+33155,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work weekly",9.0,40000.0,27.0,Argentina
+2442,Heavy,Indifferent,Highly distrust,"No, and I don't plan to",,174022.0,10.0,Germany
+6361,Heavy,Indifferent,Somewhat distrust,"No, and I don't plan to",,54527.0,5.0,France
+29424,None,Favorable,Somewhat trust,"No, and I don't plan to",7.0,71823.0,20.0,Serbia
+6986,None,Unfavorable,Somewhat distrust,"No, and I don't plan to",6.0,8788.0,20.0,Egypt
+6896,None,Indifferent,Neither trust nor distrust,"Yes, I use AI agents at work weekly",9.0,7000.0,12.0,Turkey
+2802,None,Very unfavorable,Highly distrust,"No, and I don't plan to",8.0,82370.0,23.0,Netherlands
+35737,None,Indifferent,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",7.0,182396.0,20.0,Canada
+5975,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",8.0,37125.0,10.0,Italy
+2040,None,Favorable,Somewhat trust,"Yes, I use AI agents at work weekly",9.0,285000.0,29.0,United States of America
+4583,None,Indifferent,Neither trust nor distrust,"No, but I plan to",9.0,2545.0,7.0,Malaysia
+30215,None,Indifferent,Somewhat trust,"No, and I don't plan to",3.0,85000.0,32.0,United States of America
+17756,Heavy,Favorable,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",10.0,59307.0,26.0,Bulgaria
+40781,None,Indifferent,Somewhat distrust,"No, and I don't plan to",7.0,62648.0,16.0,Austria
+13063,None,Favorable,Neither trust nor distrust,"No, but I plan to",8.0,51071.0,9.0,Canada
+36222,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",6.0,49306.0,10.0,Italy
+47330,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",,35347.0,8.0,Turkey
+35832,None,Very favorable,Somewhat trust,"Yes, I use AI agents at work monthly or infrequently",,108710.0,32.0,Norway
+22623,Heavy,Indifferent,Highly distrust,"No, I use AI exclusively in copilot/autocomplete mode",6.0,160000.0,15.0,United States of America
+9991,None,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work weekly",8.0,73089.0,10.0,Finland
+4286,None,Very unfavorable,Highly distrust,"No, and I don't plan to",4.0,69609.0,8.0,Germany
+24162,Heavy,Favorable,Neither trust nor distrust,,,4363.0,10.0,Nepal
+12878,None,Favorable,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",7.0,32484.0,10.0,Germany
+25732,Heavy,Very favorable,Highly trust,"Yes, I use AI agents at work monthly or infrequently",7.0,55687.0,10.0,Belgium
+6192,None,Very unfavorable,Highly distrust,"No, and I don't plan to",,118335.0,25.0,Germany
+40934,None,Favorable,Somewhat distrust,"No, and I don't plan to",8.0,47102.0,10.0,Greece
+27597,Heavy,Favorable,Somewhat distrust,"No, but I plan to",,46266.0,35.0,Hungary
+46413,Heavy,Favorable,Somewhat trust,,6.0,58007.0,9.0,Portugal
+2304,Heavy,Very favorable,Somewhat trust,"No, but I plan to",8.0,111975.0,19.0,Denmark
+20598,Heavy,Favorable,Somewhat trust,"No, but I plan to",,12286.0,33.0,Denmark
+4412,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work weekly",7.0,16850.0,7.0,Czech Republic
+24461,None,Unfavorable,Neither trust nor distrust,"No, and I don't plan to",,41765.0,12.0,Germany
+17907,Heavy,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",9.0,43689.0,12.0,Brazil
+4820,Heavy,Favorable,Somewhat trust,"No, and I don't plan to",5.0,31324.0,11.0,Italy
+26753,None,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work monthly or infrequently",8.0,108864.0,15.0,Denmark
+11211,Heavy,Favorable,Somewhat distrust,"No, and I don't plan to",8.0,224633.0,14.0,United Kingdom of Great Britain and Northern Ireland
+14766,Heavy,Unfavorable,Somewhat distrust,"No, but I plan to",4.0,93312.0,20.0,Denmark
+28498,Heavy,Favorable,Somewhat trust,"No, but I plan to",3.0,13000.0,4.0,Morocco
+15314,None,Favorable,Somewhat distrust,"No, and I don't plan to",7.0,100000.0,7.0,United States of America
+5593,Heavy,Favorable,Somewhat trust,"No, but I plan to",8.0,350000.0,15.0,United States of America
+23439,Heavy,Favorable,Somewhat distrust,"No, but I plan to",,68071.0,30.0,United Kingdom of Great Britain and Northern Ireland
+15146,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work monthly or infrequently",8.0,95000.0,17.0,United States of America
+35786,None,Favorable,Neither trust nor distrust,"No, but I plan to",8.0,109525.0,20.0,Czech Republic
+15132,Heavy,Favorable,Somewhat trust,"No, but I plan to",10.0,170000.0,23.0,United States of America
+48461,None,Favorable,Somewhat distrust,"Yes, I use AI agents at work weekly",7.0,81210.0,13.0,Austria
+9608,Heavy,Unfavorable,Highly distrust,"No, and I don't plan to",10.0,190000.0,32.0,United States of America
+34269,None,,,,,52207.0,6.0,Spain
+35683,Heavy,Favorable,Somewhat distrust,"Yes, I use AI agents at work weekly",,245000.0,15.0,United States of America
+10073,Heavy,Very favorable,Somewhat trust,"No, and I don't plan to",7.0,9299.0,11.0,India
+23247,Heavy,Unfavorable,Highly distrust,"No, and I don't plan to",7.0,23203.0,3.0,Spain
+28409,Heavy,Very favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",5.0,41765.0,14.0,Italy
+21703,Heavy,Very favorable,Somewhat trust,,10.0,104413.0,17.0,France
+29409,Heavy,Very favorable,Somewhat trust,"No, but I plan to",7.0,14749.0,8.0,Pakistan
+41546,Heavy,Favorable,Somewhat distrust,"Yes, I use AI agents at work monthly or infrequently",8.0,63808.0,15.0,France
+11614,None,Favorable,Somewhat trust,"Yes, I use AI agents at work weekly",9.0,11624.0,4.0,India
+5755,None,Favorable,Somewhat trust,"No, but I plan to",9.0,31809.0,35.0,Chile
+16519,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",3.0,6553.0,5.0,Brazil
+28400,Heavy,Favorable,Somewhat distrust,"Yes, I use AI agents at work daily",6.0,10682.0,12.0,"Iran, Islamic Republic of..."
+24930,Heavy,Very favorable,Highly trust,"Yes, I use AI agents at work daily",6.0,84512.0,20.0,China
+33972,Heavy,Favorable,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",6.0,27844.0,6.0,Ukraine
+36657,None,Favorable,Somewhat trust,"No, and I don't plan to",7.0,75410.0,20.0,Spain
+36607,None,Indifferent,Somewhat distrust,"No, and I don't plan to",5.0,163370.0,34.0,United Kingdom of Great Britain and Northern Ireland
+439,Heavy,Indifferent,Somewhat distrust,"Yes, I use AI agents at work weekly",2.0,18000.0,6.0,Georgia
+7276,Heavy,Favorable,Highly trust,"Yes, I use AI agents at work monthly or infrequently",8.0,42925.0,5.0,Italy
+29908,None,Unfavorable,Somewhat distrust,"No, and I don't plan to",7.0,84003.0,20.0,Norway
+42282,None,Favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",9.0,22830.0,35.0,Bolivia
+46842,None,Very favorable,Somewhat trust,"No, but I plan to",3.0,77601.0,42.0,United Kingdom of Great Britain and Northern Ireland
+4652,None,Very unfavorable,Highly distrust,"No, and I don't plan to",5.0,5638.0,42.0,South Africa
+45131,Heavy,Favorable,Highly distrust,"No, I use AI exclusively in copilot/autocomplete mode",9.0,215000.0,25.0,United States of America
+12012,None,Unsure,Somewhat distrust,"No, but I plan to",8.0,70208.0,49.0,Czech Republic
+32242,None,Indifferent,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",,2397.0,3.0,Ukraine
+32108,Heavy,Unfavorable,Highly distrust,"No, and I don't plan to",,81210.0,15.0,Germany
+48988,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",8.0,60328.0,6.0,Netherlands
+4446,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,170177.0,22.0,United Kingdom of Great Britain and Northern Ireland
+39763,Heavy,Very favorable,Somewhat trust,"No, and I don't plan to",6.0,48726.0,18.0,Italy
+16092,None,Indifferent,Somewhat distrust,"No, and I don't plan to",9.0,98612.0,40.0,Germany
+21657,Heavy,Indifferent,Somewhat distrust,"No, but I plan to",4.0,81210.0,15.0,Germany
+13532,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",5.0,371247.0,25.0,Germany
+1285,Heavy,Very favorable,Highly trust,"Yes, I use AI agents at work daily",10.0,15000.0,7.0,India
+4870,None,Indifferent,Neither trust nor distrust,"Yes, I use AI agents at work weekly",10.0,69609.0,18.0,Spain
+45832,Heavy,Very favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",5.0,4179.0,2.0,Peru
+37384,Heavy,Favorable,Somewhat trust,"No, and I don't plan to",8.0,45246.0,10.0,Portugal
+1695,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",5.0,8121.0,5.0,Ghana
+30213,None,Indifferent,Somewhat distrust,"No, and I don't plan to",,30164.0,10.0,Finland
+27267,Heavy,Indifferent,Somewhat trust,"No, and I don't plan to",8.0,92812.0,21.0,France
+5425,Heavy,Indifferent,Somewhat trust,"Yes, I use AI agents at work monthly or infrequently",7.0,69609.0,8.0,Spain
+12510,Heavy,Indifferent,Highly distrust,"No, and I don't plan to",7.0,58007.0,27.0,Germany
+29996,Heavy,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",9.0,139218.0,35.0,Germany
+9482,None,Very favorable,Somewhat trust,,,52207.0,28.0,Spain
+30415,None,Very unfavorable,Somewhat distrust,"No, and I don't plan to",3.0,32748.0,3.0,Poland
+9634,Heavy,Favorable,Somewhat trust,"No, and I don't plan to",7.0,76570.0,9.0,Germany
+13554,Heavy,Favorable,Somewhat trust,"No, but I plan to",8.0,45478.0,8.0,Greece
+4630,Heavy,Very favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",7.0,4650.0,2.0,India
+12029,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work monthly or infrequently",8.0,40605.0,7.0,Kosovo
+31981,Heavy,Unfavorable,Somewhat distrust,"No, and I don't plan to",6.0,105000.0,13.0,United States of America
+12647,Heavy,Very favorable,Highly distrust,"No, and I don't plan to",6.0,97452.0,20.0,Germany
+45516,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,78616.0,23.0,Sweden
+15944,None,Unfavorable,Highly distrust,"No, and I don't plan to",1.0,116733.0,20.0,Canada
+11180,None,,,,7.0,72509.0,11.0,Finland
+16882,None,Indifferent,Highly distrust,"No, and I don't plan to",,92812.0,41.0,Germany
+24567,None,Very unfavorable,Highly distrust,"No, and I don't plan to",8.0,65000.0,11.0,United States of America
+3762,Heavy,Favorable,Neither trust nor distrust,"No, but I plan to",5.0,1198.0,38.0,Ukraine
+46814,None,Unfavorable,Somewhat distrust,"No, and I don't plan to",8.0,192000.0,25.0,United States of America
+30548,None,Very unfavorable,Highly distrust,"No, and I don't plan to",7.0,67868.0,15.0,Czech Republic
+28489,Heavy,Unsure,Neither trust nor distrust,"Yes, I use AI agents at work daily",6.0,29958.0,9.0,Egypt
+31621,None,Very unfavorable,Highly distrust,"No, and I don't plan to",8.0,148000.0,10.0,United States of America
+26991,None,Indifferent,Somewhat distrust,"No, and I don't plan to",9.0,174022.0,27.0,Belgium
+15543,Heavy,Indifferent,Somewhat trust,"Yes, I use AI agents at work weekly",10.0,75000.0,5.0,United States of America
+1492,Heavy,Favorable,Somewhat distrust,"No, and I don't plan to",8.0,200000.0,20.0,United States of America
+10053,Heavy,Favorable,Somewhat distrust,"Yes, I use AI agents at work daily",10.0,232029.0,25.0,France
+19654,Heavy,Unfavorable,Highly distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,58007.0,15.0,Slovenia
+25224,Heavy,Favorable,Neither trust nor distrust,,9.0,185623.0,32.0,Germany
+19983,None,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work monthly or infrequently",,31572.0,10.0,South Africa
+6216,None,Very unfavorable,Highly distrust,"No, and I don't plan to",,52207.0,40.0,France
+13975,Heavy,Favorable,Somewhat distrust,"Yes, I use AI agents at work daily",7.0,65000.0,6.0,United States of America
+30454,Heavy,Very favorable,Highly distrust,"Yes, I use AI agents at work daily",6.0,84000.0,11.0,United States of America
+32055,None,Favorable,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",7.0,19722.0,11.0,Germany
+13332,Heavy,Favorable,Highly distrust,"Yes, I use AI agents at work daily",3.0,110214.0,16.0,Netherlands
+11105,Heavy,Favorable,Highly distrust,"No, and I don't plan to",,115000.0,21.0,United States of America
+26265,Heavy,Favorable,Somewhat distrust,"Yes, I use AI agents at work weekly",7.0,156563.0,20.0,United Kingdom of Great Britain and Northern Ireland
+22564,Heavy,Favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",4.0,41605.0,14.0,Ukraine
+12003,None,Very unfavorable,Highly distrust,"No, but I plan to",,150000.0,16.0,United States of America
+20269,Heavy,Favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",6.0,82906.0,10.0,Japan
+46435,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work monthly or infrequently",,11832.0,26.0,Brazil
+5826,None,Very unfavorable,Highly distrust,"No, and I don't plan to",3.0,230000.0,4.0,United States of America
+3525,None,Very unfavorable,Highly distrust,"No, and I don't plan to",8.0,300000.0,29.0,United States of America
+29442,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work weekly",3.0,1199.0,5.0,Sri Lanka
+4615,Heavy,Favorable,Neither trust nor distrust,"No, and I don't plan to",8.0,32484.0,8.0,Netherlands
+38770,None,Very unfavorable,Highly distrust,"No, and I don't plan to",,195000.0,25.0,United States of America
+40534,Heavy,Very favorable,Somewhat distrust,"Yes, I use AI agents at work daily",,120000.0,47.0,United States of America
+1562,Heavy,Very favorable,Somewhat trust,"No, but I plan to",9.0,50759.0,10.0,Poland
+36153,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work weekly",7.0,34804.0,15.0,Germany
+14572,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work weekly",8.0,42416.0,13.0,Turkey
+6034,None,Indifferent,Highly distrust,"No, and I don't plan to",7.0,50617.0,12.0,Ukraine
+4954,None,Very unfavorable,Highly distrust,"No, and I don't plan to",9.0,240000.0,30.0,United States of America
+4371,None,Unfavorable,Somewhat distrust,"Yes, I use AI agents at work monthly or infrequently",1.0,110214.0,20.0,Germany
+35092,Heavy,Favorable,Somewhat distrust,"Yes, I use AI agents at work daily",9.0,254000.0,30.0,United States of America
+42422,None,Indifferent,Somewhat distrust,"No, and I don't plan to",4.0,55687.0,10.0,Austria
+46310,Heavy,Favorable,Neither trust nor distrust,"No, but I plan to",7.0,109438.0,19.0,Canada
+4696,None,Indifferent,Highly distrust,"No, and I don't plan to",6.0,8137.0,5.0,India
+37029,Heavy,Very favorable,Somewhat trust,"No, but I plan to",5.0,25573.0,6.0,India
+10469,Heavy,Indifferent,Somewhat distrust,"No, and I don't plan to",9.0,109438.0,20.0,Canada
+24706,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,238000.0,21.0,United States of America
+43656,Heavy,Favorable,Somewhat trust,,10.0,6456.0,15.0,Nigeria
+717,None,Indifferent,Neither trust nor distrust,"No, and I don't plan to",5.0,71929.0,20.0,Greece
+42714,None,Unfavorable,Highly distrust,"No, and I don't plan to",8.0,74878.0,16.0,United Kingdom of Great Britain and Northern Ireland
+2077,None,Indifferent,Somewhat distrust,"No, and I don't plan to",8.0,36479.0,40.0,Canada
+10977,Heavy,Favorable,Somewhat distrust,"No, but I plan to",8.0,12014.0,21.0,Brazil
+25907,None,Indifferent,Somewhat trust,"No, and I don't plan to",10.0,58007.0,10.0,France
+48327,Heavy,Favorable,Somewhat trust,,6.0,210000.0,25.0,United States of America
+44070,Heavy,Very favorable,Highly distrust,"No, and I don't plan to",9.0,61996.0,7.0,Switzerland
+28654,None,Favorable,Neither trust nor distrust,"No, and I don't plan to",3.0,47566.0,20.0,Italy
+35464,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",9.0,23665.0,8.0,Brazil
+4040,Heavy,Very favorable,Somewhat trust,"No, and I don't plan to",,68071.0,40.0,United Kingdom of Great Britain and Northern Ireland
+13465,None,Indifferent,Neither trust nor distrust,"No, but I plan to",8.0,189000.0,28.0,United States of America
+22815,Heavy,Very favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",,46406.0,15.0,Italy
+49009,Heavy,Favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,49306.0,10.0,Netherlands
+40736,Heavy,Very unfavorable,Highly distrust,"No, and I don't plan to",7.0,5801.0,24.0,Germany
+36546,Heavy,Unfavorable,Neither trust nor distrust,"Yes, I use AI agents at work monthly or infrequently",2.0,58007.0,40.0,Italy
+45461,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,36000.0,17.0,India
+2347,Heavy,Indifferent,Somewhat distrust,"No, and I don't plan to",8.0,46406.0,12.0,Spain
+13684,None,Indifferent,Somewhat distrust,"Yes, I use AI agents at work monthly or infrequently",,190000.0,30.0,United States of America
+6340,None,Very unfavorable,Highly distrust,"No, and I don't plan to",8.0,20883.0,8.0,France
+4397,Heavy,Favorable,Highly distrust,"No, but I plan to",9.0,116015.0,22.0,Netherlands
+25395,None,Very unfavorable,Highly distrust,"No, and I don't plan to",8.0,69609.0,10.0,France
+5954,Heavy,Very unfavorable,Highly distrust,"Yes, I use AI agents at work daily",7.0,180000.0,23.0,United States of America
+41044,Heavy,Indifferent,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,100000.0,20.0,United States of America
+11282,None,Unfavorable,Somewhat distrust,"No, and I don't plan to",,69609.0,10.0,France
+40465,None,Unfavorable,Highly distrust,"No, and I don't plan to",,205000.0,35.0,United States of America
+37880,Heavy,Very favorable,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,125296.0,30.0,Belgium
+11829,Heavy,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",7.0,41462.0,11.0,Ukraine
+40262,None,Favorable,Somewhat trust,"No, but I plan to",9.0,126000.0,12.0,United States of America
+48794,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",7.0,92576.0,35.0,United Kingdom of Great Britain and Northern Ireland
+11973,None,Indifferent,Neither trust nor distrust,"Yes, I use AI agents at work weekly",9.0,115000.0,35.0,United States of America
+25881,Heavy,Indifferent,Somewhat trust,"Yes, I use AI agents at work weekly",6.0,75410.0,5.0,Germany
+1483,Heavy,Favorable,Highly distrust,"Yes, I use AI agents at work daily",7.0,102000.0,15.0,United States of America
+44959,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work weekly",,6618.0,10.0,Indonesia
+38847,None,Indifferent,Neither trust nor distrust,"No, but I plan to",,56379.0,40.0,South Africa
+39102,Heavy,Very unfavorable,Highly distrust,"No, and I don't plan to",4.0,46406.0,17.0,Spain
+45138,Heavy,Favorable,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",5.0,168000.0,18.0,United States of America
+5530,None,Indifferent,Neither trust nor distrust,"No, and I don't plan to",9.0,53273.0,19.0,Romania
+5327,Heavy,Favorable,Neither trust nor distrust,"No, but I plan to",8.0,120000.0,6.0,United States of America
+18751,None,Unfavorable,Highly distrust,"No, and I don't plan to",,40842.0,50.0,United Kingdom of Great Britain and Northern Ireland
+17307,None,Very unfavorable,Highly distrust,"No, and I don't plan to",8.0,59434.0,15.0,Germany
+17467,None,Unfavorable,Highly distrust,"No, and I don't plan to",9.0,69609.0,11.0,Spain
+3139,Heavy,Unfavorable,Somewhat distrust,"No, and I don't plan to",7.0,71510.0,22.0,Australia
+18872,Heavy,Unfavorable,Somewhat distrust,"No, and I don't plan to",8.0,106190.0,31.0,United Kingdom of Great Britain and Northern Ireland
+46923,Heavy,Unsure,Neither trust nor distrust,"Yes, I use AI agents at work monthly or infrequently",,36054.0,10.0,Turkey
+26976,None,Very favorable,Somewhat trust,,5.0,116015.0,43.0,Germany
+26942,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,75000.0,13.0,Ukraine
+11934,Heavy,Favorable,Somewhat distrust,"No, but I plan to",8.0,110000.0,15.0,United States of America
+25567,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,33800.0,4.0,Argentina
+13449,None,Very favorable,Somewhat distrust,"No, and I don't plan to",,40127.0,3.0,Canada
+31654,Heavy,Indifferent,Somewhat distrust,,,95299.0,7.0,United Kingdom of Great Britain and Northern Ireland
+24312,Heavy,Very unfavorable,Highly distrust,"No, but I plan to",,60328.0,23.0,Germany
+593,Heavy,Favorable,Somewhat distrust,"Yes, I use AI agents at work weekly",,185000.0,15.0,United States of America
+28097,Heavy,Favorable,Somewhat distrust,"Yes, I use AI agents at work daily",8.0,7379.0,8.0,Germany
+10765,None,Favorable,Somewhat trust,"No, and I don't plan to",6.0,150000.0,6.0,United States of America
+18153,None,Unsure,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,58007.0,4.0,Germany
+29074,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work monthly or infrequently",7.0,230000.0,24.0,United States of America
+3938,Heavy,Favorable,Somewhat distrust,"No, and I don't plan to",,76412.0,7.0,Poland
+15551,Heavy,Favorable,Highly distrust,"No, but I plan to",,95000.0,22.0,United States of America
+9914,Heavy,Very favorable,Highly distrust,"Yes, I use AI agents at work daily",8.0,165000.0,20.0,Indonesia
+36489,Heavy,Very unfavorable,Highly distrust,"No, and I don't plan to",8.0,39445.0,10.0,Spain
+30047,None,Indifferent,Highly distrust,"No, and I don't plan to",4.0,116015.0,20.0,Germany
+6846,Heavy,Favorable,Somewhat distrust,"No, but I plan to",3.0,300000.0,20.0,United States of America
+11612,Heavy,Indifferent,Somewhat trust,"No, and I don't plan to",7.0,99383.0,25.0,United Kingdom of Great Britain and Northern Ireland
+31158,Heavy,Unfavorable,Somewhat distrust,"No, and I don't plan to",7.0,105394.0,11.0,Switzerland
+41736,None,Indifferent,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",,83531.0,8.0,Netherlands
+7193,None,Favorable,Neither trust nor distrust,"No, but I plan to",6.0,3334.0,5.0,Zambia
+4965,None,Favorable,Somewhat trust,"No, and I don't plan to",8.0,54457.0,11.0,United Kingdom of Great Britain and Northern Ireland
+2301,None,Very unfavorable,,"No, and I don't plan to",,34804.0,20.0,Germany
+2291,Heavy,Very favorable,Somewhat trust,"No, and I don't plan to",7.0,3451.0,4.0,Ukraine
+390,Heavy,Indifferent,Neither trust nor distrust,"No, but I plan to",,275000.0,21.0,United States of America
+712,None,Favorable,Somewhat trust,"No, and I don't plan to",7.0,140000.0,40.0,United States of America
+38516,None,,,,,25573.0,12.0,India
+18960,None,Very unfavorable,Highly distrust,"No, and I don't plan to",8.0,83000.0,7.0,United States of America
+20732,Heavy,Indifferent,Somewhat distrust,"No, and I don't plan to",8.0,13922.0,5.0,Italy
+19507,Heavy,Indifferent,Somewhat distrust,"Yes, I use AI agents at work weekly",7.0,86163.0,25.0,Sweden
+15384,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work weekly",10.0,120000.0,16.0,United States of America
+41314,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,34804.0,6.0,Croatia
+5871,Heavy,Unfavorable,Somewhat distrust,"No, and I don't plan to",6.0,136520.0,25.0,Australia
+31847,None,Indifferent,Somewhat distrust,"Yes, I use AI agents at work monthly or infrequently",,83902.0,7.0,Canada
+33426,None,,,,3.0,2206.0,4.0,Indonesia
+9864,None,Very unfavorable,Somewhat distrust,"No, and I don't plan to",3.0,81685.0,45.0,United Kingdom of Great Britain and Northern Ireland
+9692,None,,,,8.0,111774.0,20.0,Israel
+5459,Heavy,Favorable,Neither trust nor distrust,"No, but I plan to",6.0,60000.0,5.0,Bulgaria
+15716,Heavy,Unfavorable,Highly distrust,"No, but I plan to",7.0,196000.0,11.0,United States of America
+8018,Heavy,Very favorable,Somewhat trust,"No, but I plan to",7.0,139218.0,33.0,Germany
+17440,Heavy,Very favorable,Somewhat trust,"No, but I plan to",7.0,46406.0,10.0,Germany
+37027,Heavy,Favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",7.0,45942.0,10.0,Germany
+42301,None,Indifferent,Neither trust nor distrust,"No, and I don't plan to",,17402.0,23.0,Greece
+13875,Heavy,Very favorable,Somewhat trust,"No, and I don't plan to",7.0,58007.0,10.0,France
+12953,Heavy,Indifferent,Neither trust nor distrust,"Yes, I use AI agents at work daily",9.0,41765.0,8.0,Slovakia
+45252,None,Very favorable,Somewhat trust,"No, but I plan to",0.0,32440.0,4.0,Uruguay
+14653,Heavy,Unfavorable,Highly distrust,"No, and I don't plan to",,169176.0,22.0,Poland
+891,Heavy,Unfavorable,Somewhat distrust,"No, and I don't plan to",8.0,50000.0,22.0,Ukraine
+16845,Heavy,Favorable,Neither trust nor distrust,"No, but I plan to",6.0,139968.0,10.0,Denmark
+39961,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work monthly or infrequently",8.0,148791.0,16.0,Switzerland
+5127,None,Favorable,Somewhat distrust,"Yes, I use AI agents at work weekly",6.0,127616.0,20.0,Austria
+11224,None,Favorable,Somewhat distrust,"Yes, I use AI agents at work weekly",9.0,140000.0,26.0,United States of America
+37351,Heavy,Favorable,Neither trust nor distrust,"No, and I don't plan to",9.0,69310.0,10.0,Canada
+2120,None,Favorable,Somewhat trust,"No, but I plan to",6.0,163370.0,40.0,United Kingdom of Great Britain and Northern Ireland
+22621,Heavy,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",,11983.0,4.0,Ukraine
+41498,None,Favorable,Somewhat trust,"No, but I plan to",6.0,21729.0,5.0,China
+16079,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,48726.0,6.0,Netherlands
+9212,None,Unfavorable,Highly distrust,"No, and I don't plan to",8.0,29876.0,9.0,Canada
+41564,None,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work weekly",6.0,57343.0,26.0,Japan
+5604,Heavy,Favorable,Somewhat trust,"No, but I plan to",10.0,91215.0,24.0,United Kingdom of Great Britain and Northern Ireland
+12104,Heavy,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",2.0,17605.0,2.0,Spain
+11321,None,Very unfavorable,Somewhat trust,"No, but I plan to",6.0,200000.0,10.0,United States of America
+29858,Heavy,Very favorable,Neither trust nor distrust,"No, but I plan to",9.0,81685.0,20.0,United Kingdom of Great Britain and Northern Ireland
+43362,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,58367.0,20.0,Canada
+2108,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",5.0,94846.0,10.0,Canada
+12318,Heavy,Favorable,Neither trust nor distrust,"No, and I don't plan to",7.0,22086.0,14.0,India
+16152,Heavy,Favorable,Somewhat trust,"No, but I plan to",9.0,156563.0,22.0,United Kingdom of Great Britain and Northern Ireland
+16652,Heavy,Very favorable,Neither trust nor distrust,"Yes, I use AI agents at work weekly",10.0,62180.0,24.0,Japan
+4804,None,Favorable,Neither trust nor distrust,"No, and I don't plan to",7.0,43664.0,15.0,Poland
+19674,Heavy,Favorable,Somewhat trust,"No, but I plan to",4.0,5231.0,4.0,India
+11763,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",5.0,119495.0,35.0,Italy
+35849,Heavy,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,81210.0,20.0,Spain
+5490,Heavy,Very favorable,Highly trust,"Yes, I use AI agents at work monthly or infrequently",9.0,98612.0,25.0,Finland
+35773,Heavy,Very favorable,Somewhat distrust,"Yes, I use AI agents at work daily",,235000.0,15.0,United States of America
+37316,Heavy,Indifferent,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,143021.0,33.0,Australia
+27110,Heavy,Very favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",,7281.0,3.0,Brazil
+41756,Heavy,Indifferent,Somewhat distrust,"No, and I don't plan to",5.0,4650.0,8.0,India
+2900,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",6.0,87011.0,14.0,France
+3165,None,Very unfavorable,Highly distrust,"No, and I don't plan to",9.0,131000.0,19.0,United States of America
+6800,Heavy,Favorable,Neither trust nor distrust,"No, and I don't plan to",,300000.0,18.0,United States of America
+41693,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",,3487.0,1.0,India
+5831,None,Very unfavorable,Somewhat distrust,"No, and I don't plan to",,225000.0,38.0,United States of America
+26859,Heavy,Very favorable,Somewhat trust,"No, and I don't plan to",,31993.0,5.0,United Kingdom of Great Britain and Northern Ireland
+29161,None,Very unfavorable,Highly distrust,"No, and I don't plan to",7.0,170000.0,25.0,United States of America
+4776,None,Favorable,Somewhat distrust,"No, and I don't plan to",9.0,30710.0,17.0,Argentina
+45016,Heavy,Very favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",6.0,44666.0,8.0,Italy
+6052,None,Favorable,Somewhat distrust,"No, but I plan to",6.0,43157.0,7.0,Germany
+15640,Heavy,Favorable,Somewhat distrust,"No, but I plan to",8.0,78890.0,7.0,Germany
+33776,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work monthly or infrequently",,46496.0,20.0,India
+36178,Heavy,Indifferent,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",9.0,81685.0,20.0,United Kingdom of Great Britain and Northern Ireland
+36715,None,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,69609.0,17.0,Germany
+3497,Heavy,Favorable,Somewhat trust,"No, but I plan to",3.0,117459.0,44.0,New Zealand
+4326,None,Very unfavorable,Highly distrust,"No, and I don't plan to",6.0,81210.0,20.0,Germany
+37004,None,Very unfavorable,Highly distrust,"No, and I don't plan to",7.0,50691.0,13.0,Hungary
+7232,Heavy,Unsure,Somewhat trust,"Yes, I use AI agents at work daily",,148248.0,24.0,Israel
+24301,None,Favorable,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",6.0,2249.0,10.0,Bulgaria
+9217,None,Favorable,Somewhat distrust,"No, and I don't plan to",9.0,133919.0,25.0,Australia
+20132,Heavy,Indifferent,Somewhat trust,"No, and I don't plan to",,96292.0,35.0,Germany
+18000,Heavy,Very favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",,80000.0,5.0,Argentina
+15045,Heavy,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",7.0,200000.0,32.0,Taiwan
+13570,Heavy,Favorable,Somewhat distrust,"No, and I don't plan to",5.0,74878.0,5.0,United Kingdom of Great Britain and Northern Ireland
+35953,None,Very unfavorable,Somewhat distrust,"No, and I don't plan to",8.0,92812.0,14.0,Germany
+16247,Heavy,Indifferent,Somewhat distrust,,5.0,245055.0,10.0,United Kingdom of Great Britain and Northern Ireland
+39650,None,Indifferent,Somewhat trust,"No, but I plan to",9.0,139218.0,22.0,Belgium
+24888,Heavy,Very unfavorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",6.0,25071.0,15.0,China
+4950,Heavy,Favorable,Somewhat trust,"No, but I plan to",8.0,27217.0,7.0,Germany
+9278,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work weekly",6.0,107265.0,36.0,Australia
+45756,None,Indifferent,Highly distrust,"No, I use AI exclusively in copilot/autocomplete mode",6.0,89697.0,13.0,Poland
+37405,None,Unfavorable,Somewhat distrust,"No, but I plan to",10.0,420000.0,28.0,United States of America
+36386,Heavy,Favorable,Somewhat distrust,"Yes, I use AI agents at work daily",9.0,111374.0,25.0,France
+40429,Heavy,Very favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",10.0,60000.0,14.0,Sri Lanka
+336,None,Indifferent,Somewhat distrust,"No, and I don't plan to",7.0,43775.0,5.0,Canada
+21889,Heavy,,,,8.0,58007.0,23.0,Italy
+41728,None,Very favorable,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",3.0,46496.0,5.0,India
+45910,None,Favorable,Somewhat trust,"No, and I don't plan to",6.0,145000.0,20.0,United States of America
+28905,Heavy,Unsure,Neither trust nor distrust,"No, but I plan to",7.0,69609.0,16.0,Ukraine
+25675,Heavy,Favorable,Somewhat distrust,"No, but I plan to",8.0,30222.0,8.0,India
+16188,Heavy,Favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",7.0,4177.0,8.0,Belgium
+7876,Heavy,Favorable,Somewhat trust,,4.0,29060.0,10.0,India
+26014,Heavy,Very favorable,Somewhat distrust,"Yes, I use AI agents at work daily",7.0,250000.0,27.0,United States of America
+6550,Heavy,Favorable,Somewhat distrust,"No, but I plan to",7.0,75410.0,21.0,Germany
+8426,None,Unfavorable,Neither trust nor distrust,"No, but I plan to",,100000.0,15.0,United States of America
+40265,Heavy,Favorable,Somewhat distrust,"Yes, I use AI agents at work daily",,107894.0,13.0,Germany
+37600,Heavy,Very favorable,Neither trust nor distrust,"No, and I don't plan to",8.0,105000.0,7.0,United States of America
+47577,None,Indifferent,Highly distrust,"Yes, I use AI agents at work weekly",8.0,155000.0,13.0,United States of America
+15663,Heavy,Favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",,81210.0,5.0,Italy
+26938,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",8.0,71899.0,10.0,Ukraine
+20008,None,Unfavorable,Highly distrust,"No, and I don't plan to",6.0,75410.0,12.0,Germany
+20276,None,Indifferent,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,91013.0,17.0,Australia
+17131,None,Favorable,Neither trust nor distrust,"No, and I don't plan to",7.0,148791.0,30.0,Switzerland
+34520,Heavy,,,,4.0,23720.0,4.0,Taiwan
+33591,Heavy,Very favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",10.0,16383.0,7.0,Brazil
+35080,None,Very unfavorable,Highly distrust,"No, and I don't plan to",9.0,170177.0,15.0,United Kingdom of Great Britain and Northern Ireland
+27690,None,Favorable,Neither trust nor distrust,"No, but I plan to",5.0,47423.0,15.0,Canada
+39140,Heavy,Indifferent,Somewhat trust,"No, but I plan to",10.0,171500.0,16.0,United States of America
+46837,None,Very unfavorable,Highly distrust,"No, and I don't plan to",2.0,47566.0,21.0,France
+22154,None,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",7.0,170000.0,16.0,United States of America
+20190,Heavy,Very favorable,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,90000.0,20.0,Ukraine
+18718,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",7.0,160000.0,45.0,United States of America
+2213,None,Favorable,Somewhat trust,"Yes, I use AI agents at work monthly or infrequently",3.0,95132.0,17.0,Austria
+13586,Heavy,Indifferent,Highly distrust,"Yes, I use AI agents at work weekly",7.0,74249.0,38.0,Italy
+3694,None,Very unfavorable,Highly distrust,"No, and I don't plan to",8.0,46406.0,18.0,Italy
+46511,None,Indifferent,Highly distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,62015.0,11.0,Canada
+9859,Heavy,Very unfavorable,Highly distrust,"Yes, I use AI agents at work daily",8.0,168221.0,31.0,Italy
+6490,None,Very unfavorable,Highly distrust,"No, and I don't plan to",6.0,149659.0,22.0,Germany
+15427,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work weekly",9.0,235000.0,21.0,United States of America
+33288,Heavy,Very favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",,6362.0,15.0,Chile
+45575,Heavy,Very favorable,Somewhat trust,,10.0,46918.0,12.0,Argentina
+17917,Heavy,Very favorable,Somewhat trust,"No, and I don't plan to",5.0,35744.0,9.0,India
+9806,None,Indifferent,Somewhat distrust,"No, and I don't plan to",8.0,73049.0,30.0,Netherlands
+9654,None,Favorable,Neither trust nor distrust,"No, but I plan to",9.0,98612.0,14.0,Germany
+19046,Heavy,Unfavorable,Highly distrust,"Yes, I use AI agents at work monthly or infrequently",7.0,185623.0,15.0,France
+23483,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,48726.0,20.0,Portugal
+15547,Heavy,Indifferent,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",9.0,162635.0,42.0,New Zealand
+1960,Heavy,Unfavorable,Somewhat distrust,"Yes, I use AI agents at work monthly or infrequently",9.0,170000.0,15.0,United States of America
+21480,None,Unfavorable,Highly distrust,"No, and I don't plan to",8.0,190598.0,18.0,United Kingdom of Great Britain and Northern Ireland
+1574,None,Unfavorable,Highly distrust,"No, and I don't plan to",6.0,165000.0,10.0,United States of America
+14815,None,Favorable,Highly distrust,"No, but I plan to",4.0,4796.0,4.0,Sri Lanka
+25123,Heavy,Unfavorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,44086.0,25.0,Italy
+48665,Heavy,Very favorable,Somewhat trust,"No, but I plan to",9.0,102142.0,29.0,Canada
+15862,Heavy,Very unfavorable,Highly distrust,"Yes, I use AI agents at work monthly or infrequently",,15602.0,7.0,Australia
+3570,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",7.0,150000.0,15.0,United States of America
+40365,None,Unfavorable,Highly distrust,"No, and I don't plan to",1.0,142000.0,17.0,United States of America
+4562,None,Favorable,Neither trust nor distrust,"No, but I plan to",8.0,109054.0,30.0,Germany
+22581,None,Very unfavorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",,118000.0,6.0,United States of America
+10400,None,,,,,83981.0,10.0,Denmark
+35676,None,Indifferent,Somewhat distrust,"Yes, I use AI agents at work weekly",5.0,150000.0,38.0,United States of America
+40607,Heavy,Very favorable,Somewhat trust,"No, but I plan to",,69609.0,17.0,Italy
+13746,Heavy,Very favorable,Somewhat trust,"No, but I plan to",7.0,52207.0,25.0,Andorra
+30719,Heavy,Favorable,Neither trust nor distrust,"No, but I plan to",10.0,55069.0,30.0,Thailand
+39117,None,Unfavorable,Neither trust nor distrust,"Yes, I use AI agents at work weekly",5.0,3487.0,3.0,India
+2144,None,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",8.0,90491.0,21.0,Portugal
+21926,None,Indifferent,Somewhat distrust,"Yes, I use AI agents at work weekly",9.0,57557.0,20.0,Bulgaria
+6453,None,Very unfavorable,Highly distrust,"No, and I don't plan to",5.0,180000.0,13.0,United States of America
+382,Heavy,Indifferent,Highly distrust,"No, and I don't plan to",7.0,175000.0,22.0,United States of America
+36306,None,Favorable,Neither trust nor distrust,,9.0,29004.0,9.0,Italy
+45981,Heavy,Favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",4.0,1937.0,3.0,Nigeria
+16210,Heavy,Very favorable,Somewhat trust,"No, and I don't plan to",3.0,23203.0,12.0,Greece
+12050,Heavy,Favorable,Highly distrust,"No, and I don't plan to",8.0,87011.0,30.0,France
+44693,Heavy,Favorable,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,30164.0,10.0,Italy
+2353,None,Very unfavorable,Highly distrust,"No, and I don't plan to",,37500.0,15.0,United States of America
+34841,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",3.0,5727.0,8.0,Bangladesh
+20916,Heavy,Unfavorable,Highly distrust,"No, and I don't plan to",,24363.0,13.0,France
+9192,Heavy,Indifferent,Somewhat trust,"Yes, I use AI agents at work daily",9.0,162523.0,20.0,Australia
+29850,Heavy,Indifferent,Somewhat trust,"Yes, I use AI agents at work weekly",4.0,8428.0,8.0,Pakistan
+296,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work weekly",7.0,74878.0,31.0,United Kingdom of Great Britain and Northern Ireland
+21984,None,Indifferent,Somewhat distrust,"Yes, I use AI agents at work monthly or infrequently",7.0,52207.0,20.0,Germany
+2731,Heavy,Favorable,Highly distrust,"No, and I don't plan to",8.0,110516.0,25.0,Australia
+38517,None,Unfavorable,Highly distrust,"No, and I don't plan to",5.0,67203.0,16.0,Norway
+14473,None,Favorable,Neither trust nor distrust,"No, but I plan to",8.0,81210.0,24.0,Germany
+3306,None,Unfavorable,Somewhat distrust,"No, and I don't plan to",9.0,190000.0,10.0,United States of America
+6695,Heavy,Favorable,Highly distrust,"Yes, I use AI agents at work daily",7.0,150000.0,12.0,United States of America
+10744,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",10.0,13980.0,5.0,Egypt
+20836,Heavy,Favorable,Somewhat trust,"No, but I plan to",,5083.0,6.0,Taiwan
+41453,None,,,,8.0,64968.0,30.0,France
+35708,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work monthly or infrequently",,23563.0,3.0,Malaysia
+45932,Heavy,,,,0.0,36746.0,4.0,South Korea
+44851,None,Very favorable,Somewhat trust,"No, but I plan to",6.0,55107.0,2.0,Netherlands
+2241,Heavy,Indifferent,Neither trust nor distrust,"No, and I don't plan to",8.0,89000.0,40.0,Bulgaria
+20965,Heavy,Unfavorable,Somewhat distrust,"No, and I don't plan to",9.0,80000.0,7.0,United States of America
+28842,Heavy,Favorable,Somewhat distrust,"No, but I plan to",7.0,102106.0,39.0,United Kingdom of Great Britain and Northern Ireland
+5809,None,Indifferent,Somewhat distrust,"No, and I don't plan to",6.0,110000.0,17.0,United States of America
+12375,Heavy,Indifferent,Neither trust nor distrust,"No, I use AI exclusively in copilot/autocomplete mode",8.0,140000.0,12.0,United States of America
+24410,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,210000.0,25.0,United States of America
+17248,None,Favorable,Somewhat trust,"Yes, I use AI agents at work weekly",8.0,139218.0,25.0,Belgium
+23158,None,,,,6.0,24363.0,5.0,France
+18475,None,Favorable,Somewhat trust,"No, but I plan to",8.0,120000.0,12.0,Chile
+18156,Heavy,Favorable,Somewhat trust,"No, but I plan to",,170000.0,20.0,United States of America
+25980,None,Very unfavorable,Highly distrust,"No, and I don't plan to",9.0,152000.0,27.0,United States of America
+40637,Heavy,Very favorable,Somewhat trust,"No, and I don't plan to",10.0,100000.0,20.0,United States of America
+3713,Heavy,Favorable,Highly distrust,"No, but I plan to",8.0,81210.0,6.0,Croatia
+6221,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",8.0,61756.0,14.0,Romania
+15251,None,Indifferent,Somewhat distrust,"No, and I don't plan to",8.0,145500.0,10.0,United States of America
+38691,None,Favorable,Neither trust nor distrust,"No, and I don't plan to",10.0,123993.0,36.0,Switzerland
+43226,Heavy,Very favorable,Highly trust,"No, but I plan to",8.0,210000.0,15.0,United States of America
+41130,None,Very unfavorable,Somewhat distrust,"No, and I don't plan to",10.0,46406.0,14.0,France
+32183,None,Unfavorable,Highly distrust,"No, and I don't plan to",9.0,46381.0,15.0,New Zealand
+21013,None,,,,5.0,174022.0,18.0,Germany
+37218,Heavy,Favorable,Somewhat trust,"No, but I plan to",,4533.0,12.0,India
+4301,Heavy,Favorable,Somewhat distrust,"No, but I plan to",9.0,81210.0,12.0,Netherlands
+17946,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",7.0,300000.0,28.0,United States of America
+18962,None,Indifferent,Somewhat distrust,"No, and I don't plan to",7.0,93972.0,20.0,Austria
+42432,Heavy,Very favorable,Highly trust,"Yes, I use AI agents at work daily",,67354.0,5.0,Brazil
+26027,Heavy,Indifferent,Somewhat distrust,"No, and I don't plan to",7.0,6553.0,15.0,Czech Republic
+25743,None,Unfavorable,Somewhat distrust,"No, and I don't plan to",,84580.0,13.0,Turkey
+2853,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",10.0,36435.0,6.0,Hungary
+12274,Heavy,Very favorable,Neither trust nor distrust,"Yes, I use AI agents at work monthly or infrequently",7.0,104413.0,23.0,Spain
+34923,Heavy,Favorable,Somewhat trust,"No, but I plan to",8.0,160000.0,15.0,United States of America
+20162,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work monthly or infrequently",,52207.0,6.0,Netherlands
+45364,Heavy,Very favorable,Somewhat trust,"No, but I plan to",,107894.0,32.0,Netherlands
+40863,None,Favorable,Highly distrust,"Yes, I use AI agents at work weekly",,104413.0,32.0,Finland
+38225,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work weekly",9.0,104822.0,20.0,Sweden
+30988,Heavy,Favorable,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",7.0,200000.0,22.0,United States of America
+26612,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",,300000.0,30.0,United Arab Emirates
+13686,Heavy,Favorable,Neither trust nor distrust,"No, but I plan to",5.0,185623.0,20.0,Ireland
+162,None,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work weekly",,104413.0,20.0,Germany
+27225,None,Favorable,Somewhat trust,"No, and I don't plan to",8.0,13780.0,7.0,Russian Federation
+3863,None,Indifferent,Highly distrust,"No, and I don't plan to",10.0,185623.0,31.0,France
+9465,Heavy,Very favorable,Neither trust nor distrust,"No, and I don't plan to",9.0,28083.0,8.0,Czech Republic
+6876,Heavy,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work weekly",7.0,6974.0,6.0,India
+32304,None,Very unfavorable,Highly distrust,"No, but I plan to",7.0,42125.0,40.0,Czech Republic
+13704,Heavy,Favorable,Highly distrust,"No, but I plan to",6.0,11624.0,2.0,India
+17092,Heavy,Favorable,Somewhat distrust,"Yes, I use AI agents at work daily",7.0,91485.0,10.0,United States of America
+17052,Heavy,Favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",7.0,3997.0,6.0,Sri Lanka
+18823,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",,4894.0,1.0,Colombia
+8794,None,Favorable,Neither trust nor distrust,,7.0,2436.0,15.0,Greece
+13995,Heavy,Indifferent,Neither trust nor distrust,"No, and I don't plan to",5.0,50400.0,14.0,United States of America
+43394,None,Very unfavorable,Highly distrust,"No, and I don't plan to",,95000.0,11.0,United States of America
+13745,None,Very unfavorable,Highly distrust,"No, and I don't plan to",,240000.0,14.0,United States of America
+17815,Heavy,Very favorable,Somewhat trust,"No, but I plan to",6.0,50160.0,25.0,Colombia
+36116,None,Indifferent,Neither trust nor distrust,"Yes, I use AI agents at work weekly",8.0,5800.0,9.0,Ukraine
+36055,None,Very unfavorable,Highly distrust,"No, and I don't plan to",6.0,64301.0,12.0,Poland
+45738,None,Favorable,Neither trust nor distrust,"Yes, I use AI agents at work weekly",10.0,83585.0,15.0,Peru
+31117,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",7.0,61264.0,25.0,United Kingdom of Great Britain and Northern Ireland
+13008,None,Unfavorable,Highly distrust,"No, and I don't plan to",8.0,13002.0,10.0,Australia
+22047,None,Very unfavorable,Highly distrust,"No, and I don't plan to",1.0,182000.0,18.0,United States of America
+12768,Heavy,Unfavorable,Neither trust nor distrust,"No, and I don't plan to",6.0,2757.0,10.0,Romania
+16760,None,Very unfavorable,Highly distrust,"No, and I don't plan to",,139218.0,24.0,Estonia
+3089,None,Very unfavorable,Highly distrust,"No, and I don't plan to",8.0,116733.0,19.0,Canada
+36004,None,Unsure,Neither trust nor distrust,"No, and I don't plan to",8.0,30628.0,12.0,France
+3205,Heavy,Unfavorable,Somewhat distrust,"Yes, I use AI agents at work daily",9.0,315000.0,23.0,United States of America
+44808,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",6.0,110000.0,30.0,United States of America
+10510,None,Unfavorable,Highly distrust,"No, and I don't plan to",8.0,105790.0,43.0,Canada
+757,None,Favorable,Somewhat distrust,"No, and I don't plan to",7.0,250000.0,7.0,United States of America
+15812,None,Very unfavorable,Highly distrust,"No, and I don't plan to",,75000.0,10.0,United States of America
+6496,None,Indifferent,Somewhat distrust,"No, and I don't plan to",6.0,63986.0,25.0,United Kingdom of Great Britain and Northern Ireland
+8221,None,,,,7.0,104976.0,24.0,Denmark
+24268,None,Very unfavorable,Highly distrust,"No, and I don't plan to",8.0,180000.0,50.0,United States of America
+18753,Heavy,Indifferent,Somewhat trust,"Yes, I use AI agents at work weekly",8.0,92812.0,13.0,Austria
+37500,Heavy,Favorable,Somewhat trust,"No, I use AI exclusively in copilot/autocomplete mode",7.0,49983.0,6.0,India
+46851,Heavy,Favorable,Neither trust nor distrust,"No, but I plan to",8.0,69609.0,15.0,Cyprus
+5283,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,34742.0,5.0,Mexico
+36359,Heavy,Indifferent,Highly distrust,"No, and I don't plan to",8.0,34804.0,9.0,France
+40910,None,Favorable,Somewhat trust,"No, and I don't plan to",7.0,20883.0,27.0,Cuba
+45939,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",5.0,4585.0,7.0,Viet Nam
+4929,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work weekly",5.0,235000.0,27.0,United States of America
+29880,Heavy,Favorable,Somewhat distrust,"No, but I plan to",8.0,70208.0,15.0,Czech Republic
+3544,None,Very favorable,Somewhat trust,"No, but I plan to",3.0,136141.0,21.0,United Kingdom of Great Britain and Northern Ireland
+30919,None,Favorable,Somewhat trust,"No, but I plan to",9.0,174022.0,41.0,Italy
+4065,Heavy,Indifferent,Somewhat distrust,"Yes, I use AI agents at work weekly",,272283.0,40.0,United Kingdom of Great Britain and Northern Ireland
+18642,Heavy,Indifferent,Somewhat distrust,"Yes, I use AI agents at work monthly or infrequently",9.0,173500.0,20.0,United States of America
+2044,Heavy,Favorable,Somewhat trust,"No, and I don't plan to",6.0,41765.0,30.0,France
+45586,Heavy,Indifferent,Somewhat distrust,"No, I use AI exclusively in copilot/autocomplete mode",10.0,74878.0,44.0,United Kingdom of Great Britain and Northern Ireland
+39954,None,Favorable,Somewhat trust,"Yes, I use AI agents at work weekly",7.0,21360.0,9.0,Bosnia and Herzegovina
+26411,None,Favorable,Somewhat distrust,"No, and I don't plan to",2.0,78890.0,18.0,Belgium
+1710,Heavy,Favorable,Somewhat trust,"No, but I plan to",7.0,118613.0,20.0,Bulgaria
+35830,None,Indifferent,Neither trust nor distrust,"No, but I plan to",,198389.0,42.0,Switzerland
+37732,None,,,,,75000.0,1.0,United States of America
+28998,Heavy,Very favorable,Somewhat trust,"Yes, I use AI agents at work daily",9.0,1756.0,9.0,Pakistan
+12071,Heavy,Very favorable,Neither trust nor distrust,"Yes, I use AI agents at work daily",7.0,87011.0,14.0,Spain
+5086,Heavy,Unsure,Somewhat distrust,"No, and I don't plan to",7.0,69310.0,22.0,Canada
+15534,Heavy,Very unfavorable,Somewhat distrust,"No, and I don't plan to",8.0,25000.0,20.0,Ukraine
+25424,Heavy,Favorable,Neither trust nor distrust,"No, but I plan to",7.0,69609.0,11.0,Estonia
+16522,Heavy,Favorable,Somewhat trust,"Yes, I use AI agents at work daily",8.0,145917.0,30.0,Canada
+6398,None,Favorable,Somewhat distrust,"No, and I don't plan to",6.0,45168.0,10.0,Hungary
+24213,Heavy,Very favorable,Somewhat trust,,10.0,11983.0,5.0,Ukraine
+14644,Heavy,Very favorable,Somewhat trust,"No, and I don't plan to",,7807.0,20.0,Hungary
+4354,None,Favorable,Somewhat trust,"No, and I don't plan to",8.0,98612.0,30.0,Italy
+27609,Heavy,Very favorable,Somewhat trust,"No, but I plan to",9.0,36000.0,8.0,Ethiopia
+10173,Heavy,Very favorable,Neither trust nor distrust,"No, but I plan to",,1364.0,7.0,Poland
+26175,Heavy,Favorable,Somewhat distrust,"Yes, I use AI agents at work daily",9.0,235150.0,13.0,United States of America
+28330,None,Indifferent,Neither trust nor distrust,"Yes, I use AI agents at work weekly",,58007.0,6.0,Ukraine
+45206,None,Indifferent,Neither trust nor distrust,"Yes, I use AI agents at work monthly or infrequently",10.0,72958.0,45.0,Canada
