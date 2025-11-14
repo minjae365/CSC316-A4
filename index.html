@@ -4,62 +4,51 @@
     <meta charset="utf-8" />
     <title>Do heavy AI users report higher job satisfaction?</title>
     <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <!-- D3 -->
     <script src="https://d3js.org/d3.v7.min.js"></script>
 
-    <style>
-        :root{
-            --bg:#0b0f19; --fg:#e6e8f0; --muted:#9aa6c9; --grid:#1b243b;
-        }
-        html,body{height:100%; margin:0; background:var(--bg); color:var(--fg); font:16px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";}
-        h1{font-weight:800; font-size:clamp(24px,3.8vw,42px); margin:20px 16px 4px}
-        p.lede{margin:0 16px 20px; color:var(--muted)}
-        .wrap{max-width:1100px; margin:0 auto 40px}
-        .card{background:#0f1629; border:1px solid #1c2440; border-radius:12px; padding:12px 14px; margin:16px}
-        .row{display:grid; grid-template-columns: 1fr; gap:12px}
-        @media (min-width:880px){ .row{grid-template-columns: 1fr 1fr} }
-
-        /* room to draw for SVG */
-        #scatter{height:420px}
-        #bars{height:300px}
-
-        svg{width:100%; height:100%}
-        .axis text{fill:var(--muted); font-size:12px}
-        .axis path, .axis line{stroke:#243055}
-        .grid line{stroke:var(--grid)}
-        .ref{stroke:#3a466c; stroke-dasharray:4 4}
-        .title{margin:0 0 6px 4px; font-weight:700}
-
-        /* legend chips */
-        .legend{display:flex; flex-wrap:wrap; gap:8px; margin:8px 0}
-        .chip{display:inline-flex; align-items:center; gap:8px; padding:6px 10px; border-radius:999px; background:#111a33; border:1px solid #1c2649; cursor:pointer; user-select:none}
-        .chip.off{opacity:.35}
-        .swatch{width:14px; height:14px; border-radius:50%}
-
-        /* tooltip */
-        .tooltip{position:fixed; pointer-events:none; background:#111827; border:1px solid #26314f; color:#dbe1ff; padding:8px 10px; border-radius:8px; font-size:12px; display:none; z-index:10; white-space:nowrap}
-        .dot.hidden{opacity:.1}
-
-        /* tiny numeric y labels in bars */
-        .bar-label{font-size:12px; fill:#cbd5ff}
-    </style>
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 <div class="wrap">
     <h1>Do heavy AI users report higher job satisfaction?</h1>
-    <p class="lede">Stack Overflow Developer Survey (sample). Brush the scatter to filter the bars. Click legend chips to toggle groups. Wheel/drag to zoom/pan.</p>
+    <p class="lede">
+        Sample from the Stack Overflow Developer Survey. Brush the scatter to filter the bars &
+        histogram. Click legend chips to toggle groups. Scroll / drag to zoom and pan.
+    </p>
 
+    <!-- CARD 1: Scatter + legend + selection summary -->
     <div class="card">
-        <div class="title">Detail view — Individuals</div>
+        <div class="card-header">
+            <div class="title">Detail view — Individuals</div>
+            <div class="controls">
+                <button id="toggle-density" class="toggle-btn active">Density glow</button>
+                <button id="reset-view" class="reset-btn">Reset zoom &amp; selection</button>
+            </div>
+        </div>
         <div id="legend" class="legend"></div>
         <div id="scatter"></div>
+        <div id="summary" class="summary"></div>
     </div>
 
+    <!-- CARD 2: Mean JobSat by AI use -->
     <div class="card">
-        <div class="title">Summary — Mean JobSat by AI Use</div>
+        <div class="title">Summary — Mean JobSat by AI use (current selection)</div>
         <div id="bars"></div>
     </div>
 
-    <p class="lede" style="margin:0 16px;">Figures generated from <code>data/mvp_ai_core_scatter.csv</code> (sampled individuals) and aggregated dynamically for the bars. Scale: JobSat ≈ 1–10. Compensation trimmed to [1k, 500k] when cutting the files.</p>
+    <!-- CARD 3: Histogram of JobSat in current selection -->
+    <div class="card">
+        <div class="title">Distribution — Job satisfaction in current selection</div>
+        <div id="hist"></div>
+    </div>
+
+    <p class="lede" style="margin:0 16px 24px;">
+        Figures generated from <code>data/mvp_ai_core_scatter.csv</code> (sampled individuals).
+        Job satisfaction is on ~1–10 scale. Compensation trimmed to [1k, 500k] when cutting the files.
+    </p>
 </div>
 
 <script src="app.js"></script>
